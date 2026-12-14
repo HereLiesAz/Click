@@ -12,6 +12,5 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 | --- | --- | --- |
 | Android GitHub Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fandroid-github-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fandroid-github-release.yml&view=run) |
 | Android Play Release | Central | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fandroid-play-release.yml)](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fandroid-play-release.yml&view=run) |
-| Assign Jules to Issues | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fassign-jules.yml)](https://workflows.hereliesaz.workers.dev/outcome/1065113129?workflow=.github%2Fworkflows%2Fassign-jules.yml&view=run) |
 
 <!-- central-workflow-outcomes:end -->
